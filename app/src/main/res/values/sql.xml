@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="create_table">
+        create table if not exists Creatures(
+            id integer primary key autoincrement,
+            name text,
+            bday text
+        );
+    </string>
+    <string name="add_creature">
+        insert into Creatures(name, bday)
+        values (?, ?);
+    </string>
+    <string name="read_creatures">
+        select name, bday, id from Creatures
+    </string>
+    <string name="update_creatures">
+        update creatures set
+            name = ?,
+            bday = ?
+        where id = ?;
+    </string>
+
+</resources>
